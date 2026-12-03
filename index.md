@@ -7,7 +7,7 @@ title: Beyond the Beat
 <p class="eyebrow">AUDIO FEATURES · FIVE MUSIC GENRES</p>
 <p class="lede">I wanted to see whether a song's audio features can help predict its genre.
 I compared five genres, built two models, and checked them on songs by artists that were not in training.</p>
-<p class="byline">By tunabenson · DSC 80, UC San Diego</p>
+<p class="byline">By ofekkatz · DSC 80, UC San Diego</p>
 <div class="findings"><div><strong>4,887</strong><span>songs after cleaning</span></div>
 <div><strong>0.735</strong><span>final model test macro F1</span></div>
 <div><strong>+0.267</strong><span>macro F1 improvement</span></div></div>
